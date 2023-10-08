@@ -1,6 +1,10 @@
 # Troubleshooting tips
-* Always check the **Messages** category located at the bottom of Vivado. If the tab is missing, go to the top of Vivado and re-open the tab by clicking Window > Messages.
-  * Read and resolve any errors/messages from top-to-bottom. Higher messages usually describe the root of your problems, while lower messages are byproducts of your errors.
+1. Always check your code for syntax errors (**the red squiggly lines!**)
+2. If you don't have any squiggly lines, then look out for blue highlighting in your code, hover your mouse over it, and read the error.
+3. Next, check the **Messages** category located at the bottom of Vivado. If the tab is missing, go to the top of Vivado and re-open the tab by clicking Window > Messages.
+    * Make sure to check the boxes to display **Errors** and **Critical warnings**.
+    * **Read and resolve any errors/messages from top-to-bottom**. Higher messages usually describe the root of your problems, while lower messages are byproducts of your errors. If a message doesn't seem to be informative, then read the next one below.
+    * **Read the right category**. If you are simulating and you are getting simulation errors, then scroll down to the Simulation section. This also means you can ignore any messages in the Synthesis and Implementation sections; synthesis and implementation are not run if you are only simulating.
 
 # Error index
 
