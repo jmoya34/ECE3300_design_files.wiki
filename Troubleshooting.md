@@ -2,10 +2,6 @@
 * Always check the **Messages** category located at the bottom of Vivado. If the tab is missing, go to the top of Vivado and re-open the tab by clicking Window > Messages.
   * Read and resolve any errors/messages from top-to-bottom. Higher messages usually describe the root of your problems, while lower messages are byproducts of your errors.
 
-***
-
-***
-
 # Error index
 
 ### Module <module_name> not found while processing module instance
