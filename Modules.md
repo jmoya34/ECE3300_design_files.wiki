@@ -33,5 +33,5 @@ This page is a list of all the Verilog modules we have created so far.
 # nd_ff.v
 N bit D flip flop
 
-# n-2n__dec.v
+# n-2n_dec.v
 N-bit input decoder
