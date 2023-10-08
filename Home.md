@@ -48,4 +48,4 @@ The students of Professor Ali who need to reference previously created modulues 
 
 
 
-![Monkey Verilog meme](/imgs/verilog_monkey.png)
+![Monkey Verilog meme](ECE2300_design_files/imgs/verilog_monkey.png)
