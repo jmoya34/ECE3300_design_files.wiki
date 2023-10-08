@@ -11,7 +11,7 @@ The students of Professor Ali who need to reference previously created modulues 
 ### How to use this repo?
 * The plans for this repo is to have design modules, entire lab builds that were approved, and basic important concept of Vivado aimed to help assist students.
 
-### [Beginner guide](/Beginner_guide/)
+### [Beginner guide](/ECE2300_design_files/Beginner_guide/)
 * A folder dedicated how to create a new project, setup the chip you're using, and create a new module, test bench, and set up your xdc.
 
 ### Trouble shooting errors explained
@@ -42,10 +42,10 @@ The students of Professor Ali who need to reference previously created modulues 
     - N bit D flip flop
 
 ### List of Labs
-1. [Lab 1](/lab_files/lab1_decoder/): 4x16 Decoder
-2. [Lab 2](/lab_files/lab2_7seg/): 7 segment output using 4 switches, implemented using always block
-3. [Lab 3](/lab_files/lab3_counter/): 7 segment output using counter, implemented using always block and clock divider
+1. [Lab 1](/ECE2300_design_files/lab_files/lab1_decoder/): 4x16 Decoder
+2. [Lab 2](/ECE2300_design_files/lab_files/lab2_7seg/): 7 segment output using 4 switches, implemented using always block
+3. [Lab 3](/ECE2300_design_files/lab_files/lab3_counter/): 7 segment output using counter, implemented using always block and clock divider
 
 
 
-![Monkey Verilog meme](ECE2300_design_files/imgs/verilog_monkey.png)
+![Monkey Verilog meme](/ECE2300_design_files/imgs/verilog_monkey.png)
