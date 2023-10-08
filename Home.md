@@ -14,7 +14,7 @@ The students of Professor Ali who need to reference previously created modulues 
 ### [Beginner guide](../blob/main/Beginner_guide/)
 * A folder dedicated how to create a new project, setup the chip you're using, and create a new module, test bench, and set up your xdc.
 
-### Trouble shooting errors explained
+### [Trouble shooting errors explained](/Troubleshooting.md)
 
 
 ### List of designs 
