@@ -1,7 +1,7 @@
 # Verilog (ECE3300) 
 
 ### Who is this for?
-The students of Professor Ali who need to reference previously created modulues for the swift creation of future implementation onto **NEXYS-100T**.
+The students of Professor Ali who need to reference previously created modulues for the swift creation of future implementation onto **NEXYS A7-100T**.
 
 ### Important details to know
 * Projects created and built are used in Vivado 2018.2 for the xc7a100tcsg324 chip
@@ -11,11 +11,13 @@ The students of Professor Ali who need to reference previously created modulues 
 ### How to use this repo?
 * The plans for this repo is to have design modules, entire lab builds that were approved, and basic important concept of Vivado aimed to help assist students.
 
-### [Beginner guide](../blob/main/Beginner_guide/)
-* A folder dedicated how to create a new project, setup the chip you're using, and create a new module, test bench, and set up your xdc.
+### Useful links
+* [Beginner guide](../blob/main/Beginner_guide/)
+  * A folder dedicated how to create a new project, setup the chip you're using, and create a new module, test bench, and set up your xdc.
 
-### [[Trouble shooting errors explained|Troubleshooting]]
+* [[Trouble shooting errors explained|Troubleshooting]]
 
+***
 
 ### List of designs 
 1. [Fa1bit.v]() 
